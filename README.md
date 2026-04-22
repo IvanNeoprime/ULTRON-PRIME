@@ -27,7 +27,7 @@ Você pode instalar as dependências usando o comando:
 pip install opencv-python pyttsx3 SpeechRecognition
 
 
-Problemas actuais e eventuais
+Problemas atuais e eventuais
 Erros relacionados ao reconhecimento de voz podem ocorrer se o microfone não estiver configurado corretamente.
 A ativação da câmera requer permissões adequadas e hardware funcional.
 Certifique-se de usar credenciais de e-mail válidas e seguras.
